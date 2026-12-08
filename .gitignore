@@ -23,3 +23,5 @@ tools/fetch_course.py
 !app/public/content/**/*.m4a
 !app/public/content/**/*.zip
 tools/content/.venv/
+# Claude Code 本地私密说明
+CLAUDE.local.md
