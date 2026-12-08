@@ -18,3 +18,5 @@ SPEC.md
 LOCAL.md
 tools/fetch_course.py
 *.pdf
+# Claude Code 本地私密说明
+CLAUDE.local.md
